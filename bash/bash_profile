@@ -182,7 +182,7 @@ alias rmd='render_rmd'
 # Install a new IPython kernel.
 # Run inside an activated virtual env to use Juypter.
 # Usage: `make_kernel <name>`
-alias make_kernel='python -m ipykernel install --user --name $(pyenv local | head -n 1)'
+alias make_kernel='python -m ipykernel install --user --name $(pyenv version-name)'
 # Setting line length for black
 #alias black='black -l 79'
 
